@@ -7,7 +7,8 @@ import {
     NewspaperIcon,
     ShoppingCartIcon,
     RocketLaunchIcon,
-    UsersIcon,
+    CodeBracketIcon,
+    AcademicCapIcon,
     QuestionMarkCircleIcon
 } from "@heroicons/react/24/outline";
 
@@ -16,9 +17,9 @@ export const meta: MetaFunction = () => {
         { title: "RoboCloud Hub | Robotics Learning Platform | Darsh Menon" },
         {
             name: "description",
-            content: "RoboCloud Hub - A comprehensive robotics ecosystem platform featuring learning paths, community forums, job board, and marketplace for robotics engineers and enthusiasts. Built by Darsh Menon."
+            content: "RoboCloud Hub - A comprehensive robotics ecosystem platform featuring 475+ learning guides, DSA & interview prep, community forums, a job board, and a marketplace for robotics engineers and enthusiasts. Built by Darsh Menon."
         },
-        { name: "keywords", content: "RoboCloud Hub, Robotics Platform, Robotics Jobs, Robotics Learning, Robotics Community, ROS 2, Autonomous Systems, Darsh Menon" },
+        { name: "keywords", content: "RoboCloud Hub, Robotics Platform, Robotics Jobs, Robotics Learning, Robotics Community, DSA Interview Prep, ROS 2, Autonomous Systems, Darsh Menon" },
         // Open Graph
         { property: "og:title", content: "RoboCloud Hub | Robotics Learning Platform" },
         { property: "og:description", content: "A comprehensive robotics ecosystem platform featuring learning paths, community forums, job board, and marketplace." },
@@ -42,33 +43,33 @@ export const meta: MetaFunction = () => {
 
 const features = [
     {
-        title: "Learning Paths",
-        description: "Structured courses and tutorials for mastering ROS 2, computer vision, and autonomous navigation. From beginner to advanced levels.",
+        title: "Learning Paths & Concepts Hub",
+        description: "35+ structured concept tracks and 475+ in-depth guides covering ROS 2, Nav2, MoveIt 2, SLAM, computer vision, and modern robot learning (VLA, world models, and more).",
         status: "Live",
         Icon: BookOpenIcon
     },
     {
-        title: "Community Forums",
-        description: "Connect with robotics engineers worldwide. Share projects, ask questions, and collaborate on cutting-edge research.",
+        title: "DSA & Interview Prep",
+        description: "Coding practice by topic, company-specific mock interviews, flashcards, and spaced-repetition review built for robotics and software engineering interviews.",
+        status: "Live",
+        Icon: CodeBracketIcon
+    },
+    {
+        title: "Community & Reading Clubs",
+        description: "Discussion boards, reading clubs, and a leaderboard to connect with robotics engineers, share projects, and collaborate on research.",
         status: "Live",
         Icon: ChatBubbleLeftRightIcon
     },
     {
         title: "Job Board",
-        description: "Find the latest opportunities in robotics, automation, and autonomous systems from top companies worldwide.",
-        status: "Coming Soon",
+        description: "Search and post the latest opportunities in robotics, automation, and autonomous systems from companies worldwide.",
+        status: "Live",
         Icon: BriefcaseIcon
     },
     {
-        title: "News Feed",
-        description: "Stay updated with the latest breakthroughs, research papers, and industry news in the robotics field.",
-        status: "Live",
-        Icon: NewspaperIcon
-    },
-    {
         title: "Marketplace",
-        description: "Buy and sell robotics parts, sensors, actuators, and development kits from trusted sellers.",
-        status: "Coming Soon",
+        description: "Buy and sell robotics parts, sensors, actuators, and development kits from trusted sellers in the community.",
+        status: "Live",
         Icon: ShoppingCartIcon
     },
     {
@@ -103,7 +104,7 @@ export default function RoboCloudHub() {
                             "price": "0",
                             "priceCurrency": "USD"
                         },
-                        "dateModified": "2025-12-18",
+                        "dateModified": "2026-08-24",
                         "publisher": {
                             "@type": "Person",
                             "name": "Darsh Menon",
@@ -123,8 +124,9 @@ export default function RoboCloudHub() {
                     </span>
                 </div>
                 <p className="text-xl text-gray-300 max-w-3xl leading-relaxed">
-                    The Future of Robotics Collaboration. A unified platform for learning, networking, and career growth
-                    in the robotics industry. Built with React, Node.js, and powered by a passionate community.
+                    The Future of Robotics Collaboration. A unified platform for learning, interview prep, jobs, and
+                    career growth in the robotics industry &mdash; with 475+ in-depth guides, a job board, a marketplace,
+                    and a growing community. Built with React, Node.js, and powered by a passionate community.
                 </p>
                 <a
                     href="https://robocloud-dashboard.vercel.app/"
@@ -159,10 +161,10 @@ export default function RoboCloudHub() {
             {/* Stats Section */}
             <section className="grid grid-cols-2 md:grid-cols-4 gap-6">
                 {[
-                    { label: "Interactive Experiences", value: "50+", Icon: RocketLaunchIcon },
-                    { label: "Community", value: "10+", Icon: UsersIcon },
-                    { label: "Blogs", value: "100+", Icon: NewspaperIcon },
-                    { label: "Quiz Questions", value: "1,000+", Icon: QuestionMarkCircleIcon }
+                    { label: "Concept Tracks", value: "35+", Icon: BookOpenIcon },
+                    { label: "In-Depth Guides", value: "475+", Icon: NewspaperIcon },
+                    { label: "Glossary Terms", value: "1,600+", Icon: AcademicCapIcon },
+                    { label: "Quiz Questions", value: "500+", Icon: QuestionMarkCircleIcon }
                 ].map((stat) => (
                     <UIPanel key={stat.label} className="text-center">
                         <stat.Icon className="h-8 w-8 mx-auto mb-2 text-primary-400" />
