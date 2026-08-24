@@ -11,7 +11,8 @@ import {
     AcademicCapIcon,
     QuestionMarkCircleIcon,
     CubeTransparentIcon,
-    UsersIcon
+    UsersIcon,
+    WrenchScrewdriverIcon
 } from "@heroicons/react/24/outline";
 
 export const meta: MetaFunction = () => {
@@ -91,6 +92,12 @@ const features = [
         description: "Showcase your robotics projects to the community and get feedback from experienced engineers.",
         status: "Live",
         Icon: RocketLaunchIcon
+    },
+    {
+        title: "Interactive Robotics Tools",
+        description: "83+ browser tools: unit converters, TF and costmap visualizers, and simulation-stack comparisons across ROS 2, RL, sim-to-real, and photoreal vision pipelines.",
+        status: "Live",
+        Icon: WrenchScrewdriverIcon
     }
 ];
 
