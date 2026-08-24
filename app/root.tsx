@@ -66,7 +66,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <div className="sr-only" aria-hidden="true">
           <h1>Darsh Menon - Robotics Software Engineer Portfolio</h1>
           <p>
-            Welcome to the portfolio of Darsh Menon, a Robotics Software Engineer at Asimov Robotics
+            Welcome to the portfolio of Darsh Menon, a Robotics Software Engineer at Zoho Robotics
             specializing in ROS 2, Computer Vision, Autonomous Navigation, and Reinforcement Learning.
             BITS Pilani graduate with experience in building intelligent autonomous systems.
           </p>
@@ -74,7 +74,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             Skills: ROS 2, Python, C++, OpenCV, PyTorch, Gazebo, Docker, Linux, MoveIt 2, Navigation Stack
           </p>
           <p>
-            Experience: Robotics Software Engineer at Asimov Robotics, SDE at Growth Jockey,
+            Experience: Robotics Software Engineer at Zoho Robotics, SDE at Growth Jockey,
             Business Development at Shriram Automall
           </p>
           <p>
@@ -105,9 +105,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <noscript>
           <div style={{ padding: '40px', maxWidth: '800px', margin: '0 auto', fontFamily: 'system-ui, sans-serif', color: '#333', backgroundColor: '#fff' }}>
             <h1>Darsh Menon - Robotics Software Engineer</h1>
-            <p>Welcome to the portfolio of Darsh Menon, a Robotics Software Engineer at Asimov Robotics specializing in ROS 2, Computer Vision, Autonomous Navigation, and Reinforcement Learning. BITS Pilani graduate with experience in building intelligent autonomous systems.</p>
+            <p>Welcome to the portfolio of Darsh Menon, a Robotics Software Engineer at Zoho Robotics specializing in ROS 2, Computer Vision, Autonomous Navigation, and Reinforcement Learning. BITS Pilani graduate with experience in building intelligent autonomous systems.</p>
             <h2>About</h2>
-            <p>I am a passionate robotics engineer with expertise in developing autonomous systems, computer vision applications, and reinforcement learning algorithms. Currently working at Asimov Robotics in Kochi, Kerala, India.</p>
+            <p>I am a passionate robotics engineer with expertise in developing autonomous systems, computer vision applications, and reinforcement learning algorithms. Currently working at Zoho Robotics in Kochi, Kerala, India.</p>
             <h2>Skills</h2>
             <ul>
               <li>ROS 2, MoveIt 2, Navigation Stack</li>

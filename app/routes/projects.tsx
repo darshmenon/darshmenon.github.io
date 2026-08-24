@@ -51,7 +51,7 @@ export default function Projects() {
                             "@type": "Person",
                             "name": "Darsh Menon"
                         },
-                        "dateModified": "2025-12-18",
+                        "dateModified": "2026-08-24",
                         "publisher": {
                             "@type": "Person",
                             "name": "Darsh Menon",

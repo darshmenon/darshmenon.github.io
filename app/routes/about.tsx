@@ -3,17 +3,17 @@ import { UIPanel } from "~/components/ui/UIPanel";
 
 export const meta: MetaFunction = () => {
     return [
-        { title: "About Darsh Menon | Robotics Software Engineer at Asimov Robotics | BITS Pilani Graduate" },
+        { title: "About Darsh Menon | Robotics Software Engineer at Zoho Robotics | BITS Pilani Graduate" },
         {
             name: "description",
-            content: "Learn about Darsh Menon, a Robotics Software Engineer at Asimov Robotics in Kochi, India. BITS Pilani Mechanical Engineering graduate with expertise in ROS 2, Computer Vision, SLAM, MoveIt 2, Autonomous Navigation, and Reinforcement Learning. Previously at Growth Jockey. Building intelligent autonomous systems for humanoid robots."
+            content: "Learn about Darsh Menon, a Robotics Software Engineer at Zoho Robotics in Kochi, India. BITS Pilani Mechanical Engineering graduate with expertise in ROS 2, Computer Vision, SLAM, MoveIt 2, Autonomous Navigation, and Reinforcement Learning. Previously at Growth Jockey. Building intelligent autonomous systems for humanoid robots."
         },
-        { name: "keywords", content: "Darsh Menon About, Robotics Engineer Resume, ROS 2 Developer India, Asimov Robotics Engineer, BITS Pilani Alumni, Computer Vision Expert, Autonomous Navigation, SLAM Developer, MoveIt 2, Python C++ Developer, Growth Jockey, Kochi Kerala, Robotics Professional, Humanoid Robot Developer, Machine Learning Engineer" },
+        { name: "keywords", content: "Darsh Menon About, Robotics Engineer Resume, ROS 2 Developer India, Zoho Robotics Engineer, BITS Pilani Alumni, Computer Vision Expert, Autonomous Navigation, SLAM Developer, MoveIt 2, Python C++ Developer, Growth Jockey, Kochi Kerala, Robotics Professional, Humanoid Robot Developer, Machine Learning Engineer" },
         { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
         { name: "googlebot", content: "index, follow" },
         // Open Graph
-        { property: "og:title", content: "About Darsh Menon | Robotics Software Engineer at Asimov Robotics" },
-        { property: "og:description", content: "Robotics Software Engineer at Asimov Robotics. BITS Pilani graduate specializing in ROS 2, Computer Vision, SLAM, and Autonomous Navigation. Building intelligent autonomous systems." },
+        { property: "og:title", content: "About Darsh Menon | Robotics Software Engineer at Zoho Robotics" },
+        { property: "og:description", content: "Robotics Software Engineer at Zoho Robotics. BITS Pilani graduate specializing in ROS 2, Computer Vision, SLAM, and Autonomous Navigation. Building intelligent autonomous systems." },
         { property: "og:type", content: "profile" },
         { property: "og:url", content: "https://darshmenon.github.io/about" },
         { property: "og:image", content: "https://darshmenon.github.io/assets/seo/about_preview_v2.png" },
@@ -26,7 +26,7 @@ export const meta: MetaFunction = () => {
         // Twitter Card
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: "About Darsh Menon | Robotics Software Engineer" },
-        { name: "twitter:description", content: "Robotics Software Engineer at Asimov Robotics. BITS Pilani graduate specializing in ROS 2, Computer Vision, and Autonomous Navigation." },
+        { name: "twitter:description", content: "Robotics Software Engineer at Zoho Robotics. BITS Pilani graduate specializing in ROS 2, Computer Vision, and Autonomous Navigation." },
         { name: "twitter:image", content: "https://darshmenon.github.io/assets/seo/about_preview_v2.png" },
         { name: "twitter:image:alt", content: "Darsh Menon - Robotics Software Engineer" },
         { name: "twitter:site", content: "@darsh_menon" },
@@ -40,7 +40,7 @@ const experiences = [
     {
         period: "Feb 2025 - Present",
         title: "Robotics Software Engineer",
-        company: "Asimov Robotics",
+        company: "Zoho Robotics",
         location: "Kochi, India",
         description: [
             "Developing multi-robot navigation and perception systems for autonomous mobile robots",
@@ -137,7 +137,7 @@ export default function About() {
                         "email": "darshmenon02@gmail.com",
                         "worksFor": {
                             "@type": "Organization",
-                            "name": "Asimov Robotics"
+                            "name": "Zoho Robotics"
                         },
                         "alumniOf": {
                             "@type": "CollegeOrUniversity",
@@ -150,7 +150,7 @@ export default function About() {
                             "https://medium.com/@darshmenon02"
                         ],
                         "knowsAbout": ["ROS 2", "Computer Vision", "Autonomous Navigation", "Python", "C++", "Machine Learning"],
-                        "dateModified": "2025-12-18",
+                        "dateModified": "2026-08-24",
                         "publisher": {
                             "@type": "Person",
                             "name": "Darsh Menon",
@@ -167,7 +167,7 @@ export default function About() {
                 </h1>
                 <div className="max-w-4xl space-y-4">
                     <p className="text-xl text-gray-300 leading-relaxed">
-                        <strong className="text-white">Robotics Software Engineer</strong> at Asimov Robotics, architecting intelligent autonomous systems at the intersection of <span className="text-primary-400">AI, Perception, and Human-Robot Interaction</span>.
+                        <strong className="text-white">Robotics Software Engineer</strong> at Zoho Robotics, architecting intelligent autonomous systems at the intersection of <span className="text-primary-400">AI, Perception, and Human-Robot Interaction</span>.
                     </p>
                     <p className="text-lg text-gray-400 leading-relaxed">
                         Specializing in <strong className="text-gray-300">ROS 2</strong>, <strong className="text-gray-300">Computer Vision</strong>, and <strong className="text-gray-300">Reinforcement Learning</strong> to bridge the gap between human intent and machine execution. My mission is to democratize humanoid robotics as intelligent companions, leveraging adaptive algorithms to build robots that seamlessly integrate into daily life.

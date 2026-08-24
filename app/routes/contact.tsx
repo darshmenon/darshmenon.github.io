@@ -6,9 +6,9 @@ export const meta: MetaFunction = () => {
         { title: "Contact Darsh Menon | Robotics Software Engineer | ROS 2 Consulting" },
         {
             name: "description",
-            content: "Contact Darsh Menon for robotics consulting, ROS 2 development, autonomous systems projects, or career opportunities. Robotics Software Engineer at Asimov Robotics, Kochi, Kerala, India. Open for collaborations and freelance robotics work."
+            content: "Contact Darsh Menon for robotics consulting, ROS 2 development, autonomous systems projects, or career opportunities. Robotics Software Engineer at Zoho Robotics, Kochi, Kerala, India. Open for collaborations and freelance robotics work."
         },
-        { name: "keywords", content: "Contact Darsh Menon, Hire Robotics Engineer, ROS 2 Developer India, ROS 2 Consulting, Robotics Freelancer, Asimov Robotics Kochi, Autonomous Systems Developer, Computer Vision Consultant, SLAM Developer India, Kerala Robotics Engineer" },
+        { name: "keywords", content: "Contact Darsh Menon, Hire Robotics Engineer, ROS 2 Developer India, ROS 2 Consulting, Robotics Freelancer, Zoho Robotics Kochi, Autonomous Systems Developer, Computer Vision Consultant, SLAM Developer India, Kerala Robotics Engineer" },
         { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
         { name: "googlebot", content: "index, follow" },
         // Open Graph
@@ -92,7 +92,7 @@ export default function Contact() {
                             "jobTitle": "Robotics Software Engineer",
                             "worksFor": {
                                 "@type": "Organization",
-                                "name": "Asimov Robotics"
+                                "name": "Zoho Robotics"
                             },
                             "address": {
                                 "@type": "PostalAddress",
@@ -163,7 +163,7 @@ export default function Contact() {
                             <div>
                                 <div className="text-sm text-gray-400 mb-1">Current Role</div>
                                 <div className="text-lg text-white font-medium">Robotics Software Engineer</div>
-                                <p className="text-sm text-gray-500 mt-1">@ Asimov Robotics, Kochi</p>
+                                <p className="text-sm text-gray-500 mt-1">@ Zoho Robotics, Kochi</p>
                             </div>
                         </div>
 

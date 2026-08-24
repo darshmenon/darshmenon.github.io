@@ -10,15 +10,15 @@ export const meta: MetaFunction = () => {
         { title: "Darsh Menon | Robotics Software Engineer | ROS 2 Developer | BITS Pilani" },
         {
             name: "description",
-            content: "Darsh Menon - Robotics Software Engineer at Asimov Robotics, Kochi, India. Expert in ROS 2, Computer Vision, Autonomous Navigation, SLAM, MoveIt 2, PyTorch, OpenCV, and Reinforcement Learning. BITS Pilani Mechanical Engineering graduate. Building intelligent autonomous systems for humanoid robots and industrial automation."
+            content: "Darsh Menon - Robotics Software Engineer at Zoho Robotics, Kochi, India. Expert in ROS 2, Computer Vision, Autonomous Navigation, SLAM, MoveIt 2, PyTorch, OpenCV, and Reinforcement Learning. BITS Pilani Mechanical Engineering graduate. Building intelligent autonomous systems for humanoid robots and industrial automation."
         },
-        { name: "keywords", content: "Darsh Menon, Robotics Engineer, ROS 2 Developer, Asimov Robotics, BITS Pilani, Computer Vision Engineer, Autonomous Navigation, SLAM, MoveIt 2, Python Developer, C++ Developer, Gazebo Simulation, PyTorch, OpenCV, Machine Learning Engineer, Reinforcement Learning, India, Kochi, Kerala, Robotics Jobs India, Humanoid Robots, Industrial Automation, Pick and Place Robot, Mobile Robot Navigation" },
+        { name: "keywords", content: "Darsh Menon, Robotics Engineer, ROS 2 Developer, Zoho Robotics, BITS Pilani, Computer Vision Engineer, Autonomous Navigation, SLAM, MoveIt 2, Python Developer, C++ Developer, Gazebo Simulation, PyTorch, OpenCV, Machine Learning Engineer, Reinforcement Learning, India, Kochi, Kerala, Robotics Jobs India, Humanoid Robots, Industrial Automation, Pick and Place Robot, Mobile Robot Navigation" },
         { name: "author", content: "Darsh Menon" },
         { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
         { name: "googlebot", content: "index, follow" },
         // Open Graph
         { property: "og:title", content: "Darsh Menon | Robotics Software Engineer | ROS 2 Expert" },
-        { property: "og:description", content: "Robotics Software Engineer at Asimov Robotics. Expert in ROS 2, Computer Vision, SLAM, and Autonomous Navigation. BITS Pilani graduate building intelligent autonomous systems." },
+        { property: "og:description", content: "Robotics Software Engineer at Zoho Robotics. Expert in ROS 2, Computer Vision, SLAM, and Autonomous Navigation. BITS Pilani graduate building intelligent autonomous systems." },
         { property: "og:type", content: "website" },
         { property: "og:url", content: "https://darshmenon.github.io/" },
         { property: "og:image", content: "https://darshmenon.github.io/assets/seo/home_preview.png" },
@@ -34,7 +34,7 @@ export const meta: MetaFunction = () => {
         { name: "twitter:site", content: "@darsh_menon" },
         { name: "twitter:creator", content: "@darsh_menon" },
         { name: "twitter:title", content: "Darsh Menon | Robotics Software Engineer" },
-        { name: "twitter:description", content: "Robotics Software Engineer at Asimov Robotics. Expert in ROS 2, Computer Vision, and Autonomous Navigation." },
+        { name: "twitter:description", content: "Robotics Software Engineer at Zoho Robotics. Expert in ROS 2, Computer Vision, and Autonomous Navigation." },
         { name: "twitter:image", content: "https://darshmenon.github.io/assets/seo/home_preview.png" },
         { name: "twitter:image:alt", content: "Darsh Menon - Robotics Software Engineer" },
         // Canonical
@@ -64,7 +64,7 @@ export default function Index() {
                         "jobTitle": "Robotics Software Engineer",
                         "worksFor": {
                             "@type": "Organization",
-                            "name": "Asimov Robotics",
+                            "name": "Zoho Robotics",
                             "url": "https://asimovrobotics.com"
                         },
                         "alumniOf": {
@@ -166,7 +166,7 @@ export default function Index() {
                                 "name": "What is Darsh Menon's expertise in robotics?",
                                 "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Darsh Menon specializes in ROS 2, Computer Vision, Autonomous Navigation, SLAM, MoveIt 2, and Reinforcement Learning. He works as a Robotics Software Engineer at Asimov Robotics, developing multi-robot navigation and perception systems."
+                                    "text": "Darsh Menon specializes in ROS 2, Computer Vision, Autonomous Navigation, SLAM, MoveIt 2, and Reinforcement Learning. He works as a Robotics Software Engineer at Zoho Robotics, developing multi-robot navigation and perception systems."
                                 }
                             },
                             {

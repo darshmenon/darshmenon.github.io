@@ -18,7 +18,7 @@ export function Hero() {
                 >
                     <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-primary-500/30 bg-primary-500/10 backdrop-blur-sm">
                         <span className="text-primary-400 font-mono text-sm font-medium">
-                            Robotics Software Engineer @ Asimov Robotics
+                            Robotics Software Engineer @ Zoho Robotics
                         </span>
                     </div>
 
