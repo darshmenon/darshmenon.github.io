@@ -9,7 +9,9 @@ import {
     RocketLaunchIcon,
     CodeBracketIcon,
     AcademicCapIcon,
-    QuestionMarkCircleIcon
+    QuestionMarkCircleIcon,
+    CubeTransparentIcon,
+    UsersIcon
 } from "@heroicons/react/24/outline";
 
 export const meta: MetaFunction = () => {
@@ -53,6 +55,18 @@ const features = [
         description: "Coding practice by topic, company-specific mock interviews, flashcards, and spaced-repetition review built for robotics and software engineering interviews.",
         status: "Live",
         Icon: CodeBracketIcon
+    },
+    {
+        title: "Quizzes, Flashcards & SRS",
+        description: "500+ quiz questions, spaced-repetition flashcards, and a glossary of 1,600+ terms to drill robotics and CS fundamentals until they stick.",
+        status: "Live",
+        Icon: QuestionMarkCircleIcon
+    },
+    {
+        title: "URDF Lab & 3D Viewer",
+        description: "A 40+ model URDF catalog with an in-browser 3D lab: live inverse kinematics, motion planning, and drive/WASD control, plus upload your own robot model.",
+        status: "Live",
+        Icon: CubeTransparentIcon
     },
     {
         title: "Community & Reading Clubs",
@@ -126,7 +140,7 @@ export default function RoboCloudHub() {
                 <p className="text-xl text-gray-300 max-w-3xl leading-relaxed">
                     The Future of Robotics Collaboration. A unified platform for learning, interview prep, jobs, and
                     career growth in the robotics industry &mdash; with 475+ in-depth guides, a job board, a marketplace,
-                    and a growing community. Built with React, Node.js, and powered by a passionate community.
+                    and 14K+ monthly readers. Built with React, Node.js, and powered by a passionate community.
                 </p>
                 <a
                     href="https://robocloud-dashboard.vercel.app/"
@@ -159,8 +173,9 @@ export default function RoboCloudHub() {
             </div>
 
             {/* Stats Section */}
-            <section className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <section className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
                 {[
+                    { label: "Monthly Readers", value: "14K+", Icon: UsersIcon },
                     { label: "Concept Tracks", value: "35+", Icon: BookOpenIcon },
                     { label: "In-Depth Guides", value: "475+", Icon: NewspaperIcon },
                     { label: "Glossary Terms", value: "1,600+", Icon: AcademicCapIcon },
