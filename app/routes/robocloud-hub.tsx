@@ -58,7 +58,7 @@ const features = [
     },
     {
         title: "Quizzes, Flashcards & SRS",
-        description: "500+ quiz questions, spaced-repetition flashcards, and a glossary of 1,600+ terms to drill robotics and CS fundamentals until they stick.",
+        description: "5,000+ quiz questions, spaced-repetition flashcards, and a glossary of 1,600+ terms to drill robotics and CS fundamentals until they stick.",
         status: "Live",
         Icon: QuestionMarkCircleIcon
     },
@@ -179,7 +179,7 @@ export default function RoboCloudHub() {
                     { label: "Concept Tracks", value: "35+", Icon: BookOpenIcon },
                     { label: "In-Depth Guides", value: "475+", Icon: NewspaperIcon },
                     { label: "Glossary Terms", value: "1,600+", Icon: AcademicCapIcon },
-                    { label: "Quiz Questions", value: "500+", Icon: QuestionMarkCircleIcon }
+                    { label: "Quiz Questions", value: "5,000+", Icon: QuestionMarkCircleIcon }
                 ].map((stat) => (
                     <UIPanel key={stat.label} className="text-center">
                         <stat.Icon className="h-8 w-8 mx-auto mb-2 text-primary-400" />
