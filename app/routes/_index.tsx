@@ -210,7 +210,7 @@ export default function Index() {
                         "url": "https://darshmenon.github.io/",
                         "description": "Portfolio of Darsh Menon, a Robotics Software Engineer specializing in ROS 2, Computer Vision, and Autonomous Navigation.",
                         "inLanguage": "en-US",
-                        "dateModified": "2025-12-18",
+                        "dateModified": "2026-12-06",
                         "publisher": {
                             "@type": "Person",
                             "name": "Darsh Menon",

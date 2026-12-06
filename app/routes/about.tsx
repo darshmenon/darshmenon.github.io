@@ -150,7 +150,7 @@ export default function About() {
                             "https://medium.com/@darshmenon02"
                         ],
                         "knowsAbout": ["ROS 2", "Computer Vision", "Autonomous Navigation", "Python", "C++", "Machine Learning"],
-                        "dateModified": "2026-08-24",
+                        "dateModified": "2026-12-06",
                         "publisher": {
                             "@type": "Person",
                             "name": "Darsh Menon",

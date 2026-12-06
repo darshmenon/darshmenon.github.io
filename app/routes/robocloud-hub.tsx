@@ -20,7 +20,7 @@ export const meta: MetaFunction = () => {
         { title: "RoboCloud Hub | Robotics Learning Platform | Darsh Menon" },
         {
             name: "description",
-            content: "RoboCloud Hub - A comprehensive robotics ecosystem platform featuring 475+ learning guides, DSA & interview prep, community forums, a job board, and a marketplace for robotics engineers and enthusiasts. Built by Darsh Menon."
+            content: "RoboCloud Hub - A comprehensive robotics ecosystem platform featuring 900+ learning guides, DSA & interview prep, community forums, a job board, and a marketplace for robotics engineers and enthusiasts. Built by Darsh Menon."
         },
         { name: "keywords", content: "RoboCloud Hub, Robotics Platform, Robotics Jobs, Robotics Learning, Robotics Community, DSA Interview Prep, ROS 2, Autonomous Systems, Darsh Menon" },
         // Open Graph
@@ -47,7 +47,7 @@ export const meta: MetaFunction = () => {
 const features = [
     {
         title: "Learning Paths & Concepts Hub",
-        description: "35+ structured concept tracks and 475+ in-depth guides covering ROS 2, Nav2, MoveIt 2, SLAM, computer vision, and modern robot learning (VLA, world models, and more).",
+        description: "35+ structured concept tracks and 900+ in-depth guides covering ROS 2, Nav2, MoveIt 2, SLAM, computer vision, and modern robot learning (VLA, world models, and more).",
         status: "Live",
         Icon: BookOpenIcon
     },
@@ -146,8 +146,8 @@ export default function RoboCloudHub() {
                 </div>
                 <p className="text-xl text-gray-300 max-w-3xl leading-relaxed">
                     The Future of Robotics Collaboration. A unified platform for learning, interview prep, jobs, and
-                    career growth in the robotics industry &mdash; with 475+ in-depth guides, a job board, a marketplace,
-                    and 14K+ monthly readers. Built with React, Node.js, and powered by a passionate community.
+                    career growth in the robotics industry &mdash; with 900+ in-depth guides, a job board, a marketplace,
+                    and 27K+ monthly readers. Built with React, Node.js, and powered by a passionate community.
                 </p>
                 <a
                     href="https://robocloud-dashboard.vercel.app/"
@@ -182,9 +182,9 @@ export default function RoboCloudHub() {
             {/* Stats Section */}
             <section className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
                 {[
-                    { label: "Monthly Readers", value: "14K+", Icon: UsersIcon },
+                    { label: "Monthly Readers", value: "27K+", Icon: UsersIcon },
                     { label: "Concept Tracks", value: "35+", Icon: BookOpenIcon },
-                    { label: "In-Depth Guides", value: "475+", Icon: NewspaperIcon },
+                    { label: "In-Depth Guides", value: "900+", Icon: NewspaperIcon },
                     { label: "Glossary Terms", value: "1,600+", Icon: AcademicCapIcon },
                     { label: "Quiz Questions", value: "5,000+", Icon: QuestionMarkCircleIcon }
                 ].map((stat) => (
