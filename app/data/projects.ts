@@ -111,5 +111,13 @@ export const projects: Project[] = [
         tags: ["Python", "MuJoCo", "Motion Planning", "Force Control", "Tools"],
         link: "https://github.com/darshmenon/trajlens",
         github: "https://github.com/darshmenon/trajlens"
+    },
+    {
+        id: "ros2-checkers",
+        title: "ROS 2 and Simulation Checkers",
+        description: "Small read-only checkers and benchmarks: graspdoc for failed pick-and-place trials, mjcf_doctor for MuJoCo models, slam_score and vslam_preflight for SLAM runs, lidar_imu_check, run_hygiene, and nav_bench_kit with nav_explore_eval for navigation and exploration benchmarks.",
+        tags: ["ROS 2", "SLAM", "MuJoCo", "Benchmarking", "Tools"],
+        link: "https://github.com/darshmenon/graspdoc",
+        github: "https://github.com/darshmenon/graspdoc"
     }
 ];
